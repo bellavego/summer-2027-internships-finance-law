@@ -1,6 +1,6 @@
 # Summer 2027 Finance and Law Internships
 
-**160 open roles at 67 employers** · updated December 22, 2026
+**159 open roles at 66 employers** · updated December 22, 2026
 
 Summer 2027 internships still open at banks, funds, law firms and legal nonprofits, for current juniors (class of 2028).
 
@@ -8,7 +8,7 @@ Every row is read from the employer's own careers site, not a repost aggregator,
 
 **Most openings right now:** Citigroup (10), Goldman Sachs (9), ACLU (9), Piper Sandler (8), First American (8), Susquehanna International Group (7), PIMCO (7), JPMorgan Chase (4)
 
-**8 of these were posted in the last 3 days.** They show as *New: members* below: members see the firm and apply link the day a role posts, while the first applications are still being read. [Try it free for 7 days](https://www.bellavego.com/sign-up?utm_source=github&utm_medium=list&utm_campaign=summer-2027-internships-finance-law).
+**7 of these were posted in the last 3 days.** They show as *New: members* below: members see the firm and apply link the day a role posts, while the first applications are still being read. [Try it free for 7 days](https://www.bellavego.com/sign-up?utm_source=github&utm_medium=list&utm_campaign=summer-2027-internships-finance-law).
 
 **Get your best matches by email, free, no card:** [pick your area and city](https://www.bellavego.com/internships/2027-summer?utm_source=github&utm_medium=list&utm_campaign=summer-2027-internships-finance-law).
 
@@ -34,7 +34,6 @@ Dates are the ones employers state in their own postings; most state none. [All 
 | *Members only* | Summer 2027 Education & Workplace Justice Intern (Law Student) | Washington | 2027 Summer Intern | 2026-12-21 | [New: members](https://www.bellavego.com/sign-up?utm_source=github&utm_medium=list&utm_campaign=summer-2027-internships-finance-law) |
 | *Members only* | 2027 Investment Banking Summer Analyst, Power & Utilities | Houston | 2027 Summer Intern | 2026-12-21 | [New: members](https://www.bellavego.com/sign-up?utm_source=github&utm_medium=list&utm_campaign=summer-2027-internships-finance-law) |
 | *Members only* | 2027 Investment Banking Summer Analyst, Energy | Houston | 2027 Summer Intern | 2026-12-21 | [New: members](https://www.bellavego.com/sign-up?utm_source=github&utm_medium=list&utm_campaign=summer-2027-internships-finance-law) |
-| *Members only* | Investment Management - Index Strategy Analyst - 2027 Summer Internship | BOSTON | 2027 Summer Intern | 2026-12-21 | [New: members](https://www.bellavego.com/sign-up?utm_source=github&utm_medium=list&utm_campaign=summer-2027-internships-finance-law) |
 | *Members only* | Asset Management Intern (Summer 6/7/2027 - 8/13/2027) | Chicago | 2027 Summer Intern | 2026-12-21 | [New: members](https://www.bellavego.com/sign-up?utm_source=github&utm_medium=list&utm_campaign=summer-2027-internships-finance-law) |
 | *Members only* | Private Equity Solutions Summer Internship | Charlotte | 2027 Summer Intern | 2026-12-21 | [New: members](https://www.bellavego.com/sign-up?utm_source=github&utm_medium=list&utm_campaign=summer-2027-internships-finance-law) |
 | Nautic Partners | 2027 Internship | Providence | 2027 Summer Intern | 2026-12-19 | [Apply](https://www.bellavego.com/jobs/nautic-partners-2027-internship-4117ddc?utm_source=github&utm_medium=list&utm_campaign=summer-2027-internships-finance-law) |
