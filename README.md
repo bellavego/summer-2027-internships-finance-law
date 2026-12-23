@@ -1,6 +1,6 @@
 # Summer 2027 Finance and Law Internships
 
-**179 open roles at 83 employers** · updated December 22, 2026
+**179 open roles at 83 employers** · updated December 23, 2026
 
 Summer 2027 internships still open at banks, funds, law firms and legal nonprofits, for current juniors (class of 2028).
 
