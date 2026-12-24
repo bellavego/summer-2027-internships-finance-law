@@ -1,6 +1,6 @@
 # Summer 2027 Finance and Law Internships
 
-**196 open roles at 93 employers** · updated December 23, 2026
+**196 open roles at 93 employers** · updated December 24, 2026
 
 Summer 2027 internships still open at banks, funds, law firms and legal nonprofits, for current juniors (class of 2028).
 
@@ -8,7 +8,7 @@ Every row is read from the employer's own careers site, not a repost aggregator,
 
 **Most openings right now:** Citigroup (10), Goldman Sachs (9), ACLU (9), Piper Sandler (8), Susquehanna International Group (7), First American (6), PIMCO (6), Brennan Center for Justice (5)
 
-**14 of these were posted in the last 3 days.** They show as *New: members* below: members see the firm and apply link the day a role posts, while the first applications are still being read. [Try it free for 7 days](https://www.bellavego.com/sign-up?utm_source=github&utm_medium=list&utm_campaign=summer-2027-internships-finance-law).
+**7 of these were posted in the last 3 days.** They show as *New: members* below: members see the firm and apply link the day a role posts, while the first applications are still being read. [Try it free for 7 days](https://www.bellavego.com/sign-up?utm_source=github&utm_medium=list&utm_campaign=summer-2027-internships-finance-law).
 
 **[Summer 2028 internship tracker](https://www.bellavego.com/summer-2028-tracker?utm_source=github&utm_medium=list&utm_campaign=summer-2027-internships-finance-law)**: every bank and fund with a summer 2028 role on our board, with closing dates, pay and cities in one table.
 
@@ -41,13 +41,13 @@ Dates are the ones employers state in their own postings; most state none. [All 
 | *Members only* | Research Intern- Summer 2027 | Cleveland | 2027 Summer Intern | 2026-12-22 | [New: members](https://www.bellavego.com/sign-up?for=2027-summer/equity-research&utm_source=github&utm_medium=list&utm_campaign=summer-2027-internships-finance-law) |
 | *Members only* | 2027 Intern Portfolio Management Solutions | New York | 2027 Summer Intern | 2026-12-22 | [New: members](https://www.bellavego.com/sign-up?for=2027-summer/asset-management&utm_source=github&utm_medium=list&utm_campaign=summer-2027-internships-finance-law) |
 | *Members only* | 2027 Summer MBA Investment Analyst | Los Angeles | 2027 Summer Intern | 2026-12-22 | [New: members](https://www.bellavego.com/sign-up?for=2027-summer/asset-management&utm_source=github&utm_medium=list&utm_campaign=summer-2027-internships-finance-law) |
-| *Members only* | 2027 Summer Intern Equity Research (Buy Side) Chicago | Chicago | 2027 Summer Intern | 2026-12-21 | [New: members](https://www.bellavego.com/sign-up?for=2027-summer/equity-research&utm_source=github&utm_medium=list&utm_campaign=summer-2027-internships-finance-law) |
-| *Members only* | 2027 Investment Banking Summer Associate (Washington DC) | Washington | 2027 Summer Intern | 2026-12-21 | [New: members](https://www.bellavego.com/sign-up?for=2027-summer/investment-banking&utm_source=github&utm_medium=list&utm_campaign=summer-2027-internships-finance-law) |
-| *Members only* | Summer 2027 Education & Workplace Justice Intern (Law Student) | Washington | 2027 Summer Intern | 2026-12-21 | [New: members](https://www.bellavego.com/sign-up?for=2027-summer/law-student-programs&utm_source=github&utm_medium=list&utm_campaign=summer-2027-internships-finance-law) |
-| *Members only* | Originations Intern (Summer 2027) | Santa Monica | 2027 Summer Intern | 2026-12-21 | [New: members](https://www.bellavego.com/sign-up?for=2027-summer/real-estate&utm_source=github&utm_medium=list&utm_campaign=summer-2027-internships-finance-law) |
-| *Members only* | 2027 Investment Banking Summer Analyst, Energy | Houston | 2027 Summer Intern | 2026-12-21 | [New: members](https://www.bellavego.com/sign-up?for=2027-summer/investment-banking&utm_source=github&utm_medium=list&utm_campaign=summer-2027-internships-finance-law) |
-| *Members only* | 2027 Investment Banking Summer Analyst, Power & Utilities | Houston | 2027 Summer Intern | 2026-12-21 | [New: members](https://www.bellavego.com/sign-up?for=2027-summer/investment-banking&utm_source=github&utm_medium=list&utm_campaign=summer-2027-internships-finance-law) |
-| *Members only* | Asset Management Intern (Summer 6/7/2027 - 8/13/2027) | Chicago | 2027 Summer Intern | 2026-12-21 | [New: members](https://www.bellavego.com/sign-up?for=2027-summer/real-estate&utm_source=github&utm_medium=list&utm_campaign=summer-2027-internships-finance-law) |
+| [CIBC](https://www.bellavego.com/firms/cibc?utm_source=github&utm_medium=list&utm_campaign=summer-2027-internships-finance-law) | 2027 Summer Intern Equity Research (Buy Side) Chicago | Chicago | 2027 Summer Intern | 2026-12-21 | [Apply](https://www.bellavego.com/jobs/cibc-2027-summer-intern-equity-research-buy-side-chicago-a7beeb1?utm_source=github&utm_medium=list&utm_campaign=summer-2027-internships-finance-law) |
+| DC Advisory | 2027 Investment Banking Summer Associate (Washington DC) | Washington | 2027 Summer Intern | 2026-12-21 | [Apply](https://www.bellavego.com/jobs/dc-advisory-2027-investment-banking-summer-associate-washington-dc-f9ca372?utm_source=github&utm_medium=list&utm_campaign=summer-2027-internships-finance-law) |
+| National Womens Law Center | Summer 2027 Education & Workplace Justice Intern (Law Student) | Washington | 2027 Summer Intern | 2026-12-21 | [Apply](https://www.bellavego.com/jobs/national-womens-law-center-summer-2027-education-workplace-justice-intern-law-student-08928ed?utm_source=github&utm_medium=list&utm_campaign=summer-2027-internships-finance-law) |
+| Lincoln Avenue Communities | Originations Intern (Summer 2027) | Santa Monica | 2027 Summer Intern | 2026-12-21 | [Apply](https://www.bellavego.com/jobs/lincoln-avenue-communities-originations-intern-summer-2027-db4dbd5?utm_source=github&utm_medium=list&utm_campaign=summer-2027-internships-finance-law) |
+| [Scotiabank](https://www.bellavego.com/firms/scotiabank?utm_source=github&utm_medium=list&utm_campaign=summer-2027-internships-finance-law) | 2027 Investment Banking Summer Analyst, Energy | Houston | 2027 Summer Intern | 2026-12-21 | [Apply](https://www.bellavego.com/jobs/scotiabank-2027-investment-banking-summer-analyst-energy-dc8f1cc?utm_source=github&utm_medium=list&utm_campaign=summer-2027-internships-finance-law) |
+| [Scotiabank](https://www.bellavego.com/firms/scotiabank?utm_source=github&utm_medium=list&utm_campaign=summer-2027-internships-finance-law) | 2027 Investment Banking Summer Analyst, Power & Utilities | Houston | 2027 Summer Intern | 2026-12-21 | [Apply](https://www.bellavego.com/jobs/scotiabank-2027-investment-banking-summer-analyst-power-utilities-8efa30d?utm_source=github&utm_medium=list&utm_campaign=summer-2027-internships-finance-law) |
+| [Brookfield Properties](https://www.bellavego.com/firms/brookfield-properties?utm_source=github&utm_medium=list&utm_campaign=summer-2027-internships-finance-law) | Asset Management Intern (Summer 6/7/2027 - 8/13/2027) | Chicago | 2027 Summer Intern | 2026-12-21 | [Apply](https://www.bellavego.com/jobs/brookfield-properties-asset-management-intern-summer-6-7-2027-8-13-2027-8e6b69b?utm_source=github&utm_medium=list&utm_campaign=summer-2027-internships-finance-law) |
 | Nautic Partners | 2027 Internship | Providence | 2027 Summer Intern | 2026-12-19 | [Apply](https://www.bellavego.com/jobs/nautic-partners-2027-internship-4117ddc?utm_source=github&utm_medium=list&utm_campaign=summer-2027-internships-finance-law) |
 | Baker Tilly | Summer 2027 Legal Intern | USA IL Chicago 800 W Fulton | 2027 Summer Intern | 2026-12-18 | [Apply](https://www.bellavego.com/jobs/baker-tilly-summer-2027-legal-intern-be3e4cd?utm_source=github&utm_medium=list&utm_campaign=summer-2027-internships-finance-law) |
 | Southern Poverty Law Center | Intern, Intelligence Project - History, Advocacy and Extremist Research (Summer 2027) | Atlanta +more | 2027 Summer Intern | 2026-12-18 | [Apply](https://www.bellavego.com/jobs/southern-poverty-law-center-intern-intelligence-project-history-advocacy-and-extremist-research-su-a1c43ae?utm_source=github&utm_medium=list&utm_campaign=summer-2027-internships-finance-law) |
@@ -233,7 +233,7 @@ Dates are the ones employers state in their own postings; most state none. [All 
 
 ## How this list works
 
-- Sources: each employer's own applicant tracking system (Workday, Greenhouse, Lever, Oracle, iCIMS and others), checked three times a day.
+- Sources: each employer's own applicant tracking system (Workday, Greenhouse, Lever, Oracle, iCIMS and others), checked once a day.
 - Class year and experience come from the posting text itself ("2028 Summer Analyst", "0-2 years", "JD required").
 - Closed postings drop off on the next refresh.
 
