@@ -2,9 +2,9 @@
 
 Summer 2027 internships still open at banks, funds, law firms and legal nonprofits, for current juniors (class of 2028), plus law student roles and MBA summer associate programs in their own sections.
 
-**213 open postings from 104 employers on our board** · updated December 24, 2026, once a day · [search and filter them](https://www.bellavego.com/internships/2027-summer?utm_source=github&utm_medium=list&utm_campaign=summer-2027-internships-finance-law)
+**213 open postings from 104 employers on our board** · updated December 25, 2026, once a day · [search and filter them](https://www.bellavego.com/internships/2027-summer?utm_source=github&utm_medium=list&utm_campaign=summer-2027-internships-finance-law)
 
-**9** were posted in the last 3 days. Those rows leave out the employer until the date shown, when they open to everyone. [Members](https://www.bellavego.com/sign-up?utm_source=github&utm_medium=list&utm_campaign=summer-2027-internships-finance-law) see them now.
+**4** were posted in the last 3 days. Those rows leave out the employer until the date shown, when they open to everyone. [Members](https://www.bellavego.com/sign-up?utm_source=github&utm_medium=list&utm_campaign=summer-2027-internships-finance-law) see them now.
 
 Jump to: [Finance (103)](#finance-103) · [Law and policy (53)](#law-and-policy-53) · [MBA summer associate programs (57)](#mba-summer-associate-programs-57) · [Closing soonest](#closing-soonest)
 
@@ -14,10 +14,10 @@ Jump to: [Finance (103)](#finance-103) · [Law and policy (53)](#law-and-policy-
 |---|---|---|---|---|---|---|
 | *New* | Venture Capital - Graduate Internship Summer 2027 | Palo Alto, CA | Summer 2027 |  | 2026-12-24 | [Opens Dec 27](https://www.bellavego.com/internships/2027-summer?utm_source=github&utm_medium=list&utm_campaign=summer-2027-internships-finance-law) |
 | *New* | Private Equity Investment Team 2027 Summer Analyst / (Rising Senior, Class of 2028) | Newtown Square, PA | Summer 2027 |  | 2026-12-23 | [Opens Dec 26](https://www.bellavego.com/internships/2027-summer/private-equity?utm_source=github&utm_medium=list&utm_campaign=summer-2027-internships-finance-law) |
-| *New* | 2027 Investment Banking Summer Analyst - Charlotte, NC | Charlotte, NC | Summer 2027 |  | 2026-12-22 | [Opens Dec 25](https://www.bellavego.com/internships/2027-summer/investment-banking?utm_source=github&utm_medium=list&utm_campaign=summer-2027-internships-finance-law) |
-| *New* | 2027 Case Competition - Summer 2028 Investment Team Internship | Philadelphia, PA | Summer 2027 |  | 2026-12-22 | [Opens Dec 25](https://www.bellavego.com/internships/2027-summer/private-equity?utm_source=github&utm_medium=list&utm_campaign=summer-2027-internships-finance-law) |
-| *New* | Research Intern- Summer 2027 | Cleveland, OH | Summer 2027 |  | 2026-12-22 | [Opens Dec 25](https://www.bellavego.com/internships/2027-summer?utm_source=github&utm_medium=list&utm_campaign=summer-2027-internships-finance-law) |
-| *New* | 2027 Intern Portfolio Management Solutions | New York, NY | Summer 2027 |  | 2026-12-22 | [Opens Dec 25](https://www.bellavego.com/internships/2027-summer/asset-management?utm_source=github&utm_medium=list&utm_campaign=summer-2027-internships-finance-law) |
+| [KeyBanc Capital Markets](https://www.bellavego.com/firms/keybanc-capital-markets?utm_source=github&utm_medium=list&utm_campaign=summer-2027-internships-finance-law) | 2027 KBCM Investment Banking Summer Analyst - Charlotte, NC | Charlotte, NC | Summer 2027 |  | 2026-12-22 | [Apply](https://www.bellavego.com/jobs/keybanc-capital-markets-2027-kbcm-investment-banking-summer-analyst-charlotte-nc-f0dd501?utm_source=github&utm_medium=list&utm_campaign=summer-2027-internships-finance-law) |
+| [LLR Partners](https://www.bellavego.com/firms/llr-partners?utm_source=github&utm_medium=list&utm_campaign=summer-2027-internships-finance-law) | 2027 LLR Case Competition - Summer 2028 Investment Team Internship | Philadelphia, PA | Summer 2027 |  | 2026-12-22 | [Apply](https://www.bellavego.com/jobs/llr-partners-2027-llr-case-competition-summer-2028-investment-team-internship-eb24799?utm_source=github&utm_medium=list&utm_campaign=summer-2027-internships-finance-law) |
+| Cleveland Research | Research Intern- Summer 2027 | Cleveland, OH | Summer 2027 |  | 2026-12-22 | [Apply](https://www.bellavego.com/jobs/cleveland-research-research-intern-summer-2027-521a126?utm_source=github&utm_medium=list&utm_campaign=summer-2027-internships-finance-law) |
+| Silvercrest Asset Management | 2027 Intern Portfolio Management Solutions | New York, NY | Summer 2027 |  | 2026-12-22 | [Apply](https://www.bellavego.com/jobs/silvercrest-asset-management-2027-intern-portfolio-management-solutions-e09fde7?utm_source=github&utm_medium=list&utm_campaign=summer-2027-internships-finance-law) |
 | [CIBC](https://www.bellavego.com/firms/cibc?utm_source=github&utm_medium=list&utm_campaign=summer-2027-internships-finance-law) | 2027 Summer Intern Equity Research (Buy Side) Chicago | Chicago, IL | Summer 2027 |  | 2026-12-21 | [Apply](https://www.bellavego.com/jobs/cibc-2027-summer-intern-equity-research-buy-side-chicago-a7beeb1?utm_source=github&utm_medium=list&utm_campaign=summer-2027-internships-finance-law) |
 | Lincoln Avenue Communities | Originations Intern (Summer 2027) | Santa Monica, CA | Summer 2027 |  | 2026-12-21 | [Apply](https://www.bellavego.com/jobs/lincoln-avenue-communities-originations-intern-summer-2027-db4dbd5?utm_source=github&utm_medium=list&utm_campaign=summer-2027-internships-finance-law) |
 | [Scotiabank](https://www.bellavego.com/firms/scotiabank?utm_source=github&utm_medium=list&utm_campaign=summer-2027-internships-finance-law) | 2027 Investment Banking Summer Analyst, Energy | Houston, TX | Summer 2027 |  | 2026-12-21 | [Apply](https://www.bellavego.com/jobs/scotiabank-2027-investment-banking-summer-analyst-energy-dc8f1cc?utm_source=github&utm_medium=list&utm_campaign=summer-2027-internships-finance-law) |
@@ -174,7 +174,7 @@ Jump to: [Finance (103)](#finance-103) · [Law and policy (53)](#law-and-policy-
 
 | Employer | Role | Location | Level | Pay per year | Posted | Link |
 |---|---|---|---|---|---|---|
-| *New* | 2027 Summer MBA Investment Analyst | Los Angeles, CA | Summer 2027 |  | 2026-12-22 | [Opens Dec 25](https://www.bellavego.com/internships/2027-summer/asset-management?utm_source=github&utm_medium=list&utm_campaign=summer-2027-internships-finance-law) |
+| Hotchkis and Wiley | 2027 Summer MBA Investment Analyst | Los Angeles, CA | Summer 2027 |  | 2026-12-22 | [Apply](https://www.bellavego.com/jobs/hotchkis-and-wiley-2027-summer-mba-investment-analyst-f8dbdab?utm_source=github&utm_medium=list&utm_campaign=summer-2027-internships-finance-law) |
 | DC Advisory | 2027 Investment Banking Summer Associate (Washington DC) | Washington, DC | Summer 2027 |  | 2026-12-21 | [Apply](https://www.bellavego.com/jobs/dc-advisory-2027-investment-banking-summer-associate-washington-dc-f9ca372?utm_source=github&utm_medium=list&utm_campaign=summer-2027-internships-finance-law) |
 | [Nomura](https://www.bellavego.com/firms/nomura?utm_source=github&utm_medium=list&utm_campaign=summer-2027-internships-finance-law) | 2027 Investment Banking Summer Associate Program - San Francisco | San Francisco, CA | Summer 2027 |  | 2026-12-13 | [Apply](https://www.bellavego.com/jobs/nomura-2027-investment-banking-summer-associate-program-san-francisco-9ec4cfc?utm_source=github&utm_medium=list&utm_campaign=summer-2027-internships-finance-law) |
 | [Goldman Sachs](https://www.bellavego.com/firms/goldman-sachs/2027-summer?utm_source=github&utm_medium=list&utm_campaign=summer-2027-internships-finance-law) | 2027 / Americas / Chicago / Investment Banking / Summer Associate | Chicago, IL | Summer 2027 |  | 2026-12-13 | [Apply](https://www.bellavego.com/jobs/goldman-sachs-2027-americas-chicago-investment-banking-summer-associate-9a72ee7?utm_source=github&utm_medium=list&utm_campaign=summer-2027-internships-finance-law) |
@@ -231,6 +231,7 @@ Jump to: [Finance (103)](#finance-103) · [Law and policy (53)](#law-and-policy-
 
 | Closes | Employer | Open postings |
 |---|---|---|
+| Jan 3, 2027 | [LLR Partners](https://www.bellavego.com/firms/llr-partners?utm_source=github&utm_medium=list&utm_campaign=summer-2027-internships-finance-law) | 1 |
 | Jan 8, 2027 | [BioMed Realty](https://www.bellavego.com/firms/biomed-realty/2027-summer?utm_source=github&utm_medium=list&utm_campaign=summer-2027-internships-finance-law) | 5 |
 | Jan 8, 2027 | [CIBC](https://www.bellavego.com/firms/cibc?utm_source=github&utm_medium=list&utm_campaign=summer-2027-internships-finance-law) | 1 |
 | Jan 8, 2027 | Kostelanetz | 1 |
