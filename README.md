@@ -461,6 +461,10 @@ Membership adds the newest roles and up to two emails a day with roles that fit 
 
 ## Related lists
 
+- [Summer 2027 Investment Banking Internships](../../../summer-2027-investment-banking-internships)
+- [Summer 2027 Real Estate Internships](../../../summer-2027-real-estate-internships)
+- [Summer 2027 Private Equity, Hedge Fund and Asset Management Internships](../../../summer-2027-private-equity-internships)
+- [Summer 2027 Legal Internships](../../../summer-2027-legal-internships)
 - [Summer 2028 Finance Internships](../../../summer-2028-finance-internships)
 - [2027 Finance New Grad and Entry-Level Jobs](../../../finance-new-grad-2027)
 - [Entry-Level Investment Banking Jobs](../../../entry-level-investment-banking-jobs)
@@ -469,10 +473,6 @@ Membership adds the newest roles and up to two emails a day with roles that fit 
 - [Summer 2028 Finance Internships in Chicago](../../../summer-2028-finance-internships-chicago)
 - [Summer 2028 Finance Internships in California](../../../summer-2028-finance-internships-california)
 - [Quant Internships and New Grad Jobs 2027](../../../quant-internships-new-grad-2027)
-- [Real Estate Internships and Entry-Level Jobs](../../../real-estate-internships-entry-level)
-- [1L and 2L Summer Associate Programs (Summer 2027 and 2028)](../../../law-summer-associate-2027)
-- [Paralegal and Legal Jobs That Don't Require a JD](../../../paralegal-jobs-no-jd)
-- [Entry-Level Legal Jobs](../../../entry-level-legal-jobs)
 - [All lists](https://github.com/bellavego?tab=repositories)
 
 ---
