@@ -27,7 +27,7 @@ Jump to: [More closing dates](#more-closing-dates) · [Finance (173)](#finance-1
 
 **A free account opens 5 newer jobs now** (finance: 3; year not stated: 1; Master's and PhD internships: 1), up to 3 days before they are free here: [see today's roles](https://www.bellavego.com/internships/2027-summer?utm_source=github&utm_medium=list&utm_campaign=summer-2027-internships-finance-law&utm_content=summer-2027-internships-finance-law.top-new) or [the titles below](#new-in-the-last-3-days-5). Sign in with Google, no card.
 
-**Closest lists:** [Summer 2027 Investment Banking Internships](https://github.com/bellavego/summer-2027-investment-banking-internships) · [Summer 2027 Private Equity, Hedge Fund and Asset Management Internships](https://github.com/bellavego/summer-2027-private-equity-internships) · [Summer 2027 Finance Internships in New York City](https://github.com/bellavego/summer-2027-finance-internships-nyc) · [Summer 2027 Finance Internships in California](https://github.com/bellavego/summer-2027-finance-internships-california) · [Summer 2027 Finance Internships in Texas](https://github.com/bellavego/summer-2027-finance-internships-texas) · [Summer 2027 Finance Internships in Chicago](https://github.com/bellavego/summer-2027-finance-internships-chicago) · [Summer 2027 Real Estate Internships](https://github.com/bellavego/summer-2027-real-estate-internships) · [Summer 2027 Legal Internships](https://github.com/bellavego/summer-2027-legal-internships) · [MBA Finance Internships and Summer Associate Programs, Summer 2027](https://github.com/bellavego/mba-finance-internships-2027) · [Quant Internships and New Grad Jobs 2027](https://github.com/bellavego/quant-internships-new-grad-2027)
+**Closest lists:** [Summer 2027 Investment Banking Internships](https://github.com/bellavego/summer-2027-investment-banking-internships) · [Summer 2027 Private Equity, Hedge Fund and Asset Management Internships](https://github.com/bellavego/summer-2027-private-equity-internships) · [Summer 2027 Asset Management and Equity Research Internships](https://github.com/bellavego/summer-2027-asset-management-internships) · [Summer 2027 Sales and Trading and Hedge Fund Internships](https://github.com/bellavego/summer-2027-sales-and-trading-internships) · [Summer 2027 Finance Internships in New York City](https://github.com/bellavego/summer-2027-finance-internships-nyc) · [Summer 2027 Finance Internships in California](https://github.com/bellavego/summer-2027-finance-internships-california) · [Summer 2027 Finance Internships in Texas](https://github.com/bellavego/summer-2027-finance-internships-texas) · [Summer 2027 Finance Internships in Chicago](https://github.com/bellavego/summer-2027-finance-internships-chicago) · [Summer 2027 Real Estate Internships](https://github.com/bellavego/summer-2027-real-estate-internships) · [Summer 2027 Legal Internships](https://github.com/bellavego/summer-2027-legal-internships) · [MBA Finance Internships and Summer Associate Programs, Summer 2027](https://github.com/bellavego/mba-finance-internships-2027) · [Quant Internships and New Grad Jobs 2027](https://github.com/bellavego/quant-internships-new-grad-2027)
 
 **Graduating in 2028?** [Summer 2027 finance internships still open](https://www.bellavego.com/summer-2027-tracker?utm_source=github&utm_medium=list&utm_campaign=summer-2027-internships-finance-law&utm_content=summer-2027-internships-finance-law.tracker-2027): MBA and PhD programs left out, with days open, closing dates and graduation rules.
 
@@ -549,11 +549,11 @@ Membership adds the newest roles, 3 days before they are free here, and up to tw
 - [Summer 2027 Finance Internships in California](../../../summer-2027-finance-internships-california)
 - [Summer 2027 Finance Internships in Texas](../../../summer-2027-finance-internships-texas)
 - [Summer 2027 Finance Internships in Chicago](../../../summer-2027-finance-internships-chicago)
+- [Summer 2027 Asset Management and Equity Research Internships](../../../summer-2027-asset-management-internships)
+- [Summer 2027 Sales and Trading and Hedge Fund Internships](../../../summer-2027-sales-and-trading-internships)
 - [Summer 2027 Legal Internships](../../../summer-2027-legal-internships)
 - [Summer 2027 Legal Internships in California](../../../summer-2027-legal-internships-california)
-- [Summer 2028 Finance Internships](../../../summer-2028-finance-internships)
-- [New Grad Finance Jobs 2027 and Entry-Level Finance Jobs](../../../finance-new-grad-2027)
-- [Entry-Level Investment Banking Jobs](../../../entry-level-investment-banking-jobs)
+- [Summer 2027 Legal Internships in New York City](../../../summer-2027-legal-internships-nyc)
 - [All lists](https://github.com/bellavego?tab=repositories)
 
 ---
