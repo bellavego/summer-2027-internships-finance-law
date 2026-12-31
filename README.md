@@ -2,7 +2,7 @@
 
 Summer 2027 internships still open at banks, funds, law firms and legal nonprofits, for current juniors (class of 2028), with law student roles, PhD roles, MBA programs and internships with no year in the title in their own sections.
 
-**430 jobs free to open, no account needed.** Updated December 31, 2026, once a day. Click a title, then Apply on its page opens the original posting (it asks for your email the first time). [Search and filter](https://www.bellavego.com/internships/2027-summer?utm_source=github&utm_medium=list&utm_campaign=summer-2027-internships-finance-law&utm_content=summer-2027-internships-finance-law.top-search).
+**430 jobs free to read in full.** Updated December 31, 2026, once a day. Click a title, then Apply on its page opens the original posting (with a free account: one click with Google, no card). [Search and filter](https://www.bellavego.com/internships/2027-summer?utm_source=github&utm_medium=list&utm_campaign=summer-2027-internships-finance-law&utm_content=summer-2027-internships-finance-law.top-search).
 
 **A free account gets new roles during their first 3 days, plus an email of roles that fit you:** [sign up with Google](https://www.bellavego.com/sign-up?utm_source=github&utm_medium=list&utm_campaign=summer-2027-internships-finance-law&utm_content=summer-2027-internships-finance-law.top-account). 4 on this list are that new today: [see the titles](#new-in-the-last-3-days-4).
 
