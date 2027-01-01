@@ -26,6 +26,8 @@ Summer 2027 internships still open at banks, funds, law firms and legal nonprofi
 - **Jan 3** (law) · [Summer 2027 Legal Intern - First Year Law Student](https://www.bellavego.com/jobs/aclu-of-pennsylvania-summer-2027-legal-intern-first-year-law-student-e38f368?utm_source=github&utm_medium=list&utm_campaign=summer-2027-internships-finance-law&utm_content=summer-2027-internships-finance-law.top-closing) · ACLU of Pennsylvania · Pittsburgh, PA
 - [More closing dates](#more-closing-dates)
 
+**Coming back to this list?** Bookmark it. [Put closing dates in your calendar](https://github.com/bellavego/finance-internship-deadlines-calendar). [Copy the spreadsheet tracker](https://github.com/bellavego/finance-internship-tracker).
+
 Jump to: [Finance (180)](#finance-180) · [Private equity, credit and venture (19)](#private-equity-credit-and-venture-19) · [Asset management and equity research (23)](#asset-management-and-equity-research-23) · [Investment banking (18)](#investment-banking-18) · [Trading, hedge funds and quant (24)](#trading-hedge-funds-and-quant-24) · [Real estate (81)](#real-estate-81) · [Wealth management (13)](#wealth-management-13) · [Other areas (2)](#other-areas-2) · [Law and policy (129)](#law-and-policy-129) · [Internships, year not stated in the title (54)](#internships-year-not-stated-in-the-title-54) · [MBA summer associate programs (54)](#mba-summer-associate-programs-54) · [Master's and PhD internships (26)](#masters-and-phd-internships-26) · [New in the last 3 days (6)](#new-in-the-last-3-days-6)
 
 **More summer 2027 lists**
@@ -538,7 +540,7 @@ These are the newest roles on our board. Each opens to everyone on the date in i
 
 **Employers with the most open roles:** JLL (15), Colorado Legal Services (11), PulteGroup (11), Piper Sandler (10), ACLU (9), Public Counsel (7). 287 postings state pay and 90 state a closing date.
 
-**Know a role that is missing, or one that has closed?** [Tell us here](https://github.com/bellavego/summer-2027-internships-finance-law/issues/new?title=Missing%20or%20closed%20role&body=Link%20to%20the%20posting%3A%20).
+**Know a role that is missing, or one that has closed?** [Tell us here](https://github.com/bellavego/summer-2027-internships-finance-law/issues/new?template=role.yml).
 
 ## How to read this list
 
@@ -549,7 +551,9 @@ These are the newest roles on our board. Each opens to everyone on the date in i
 ## Free tools
 
 - Google Sheet: paste `=IMPORTDATA("https://www.bellavego.com/feeds/opened.csv")` into cell A1 to list each firm and the day it opened ([how it works](https://www.bellavego.com/tracker?utm_source=github&utm_medium=list&utm_campaign=summer-2027-internships-finance-law&utm_content=summer-2027-internships-finance-law.sheet)).
-- [Recruiting calendar](https://www.bellavego.com/recruiting-calendar?utm_source=github&utm_medium=list&utm_campaign=summer-2027-internships-finance-law&utm_content=summer-2027-internships-finance-law.calendar) for Google, Apple or Outlook.
+- [Finance internship tracker](https://github.com/bellavego/finance-internship-tracker): a spreadsheet for Excel and Google Sheets with the open programs filled in.
+- [Internship deadlines calendar](https://github.com/bellavego/finance-internship-deadlines-calendar): closing dates for Google, Apple or Outlook.
+- [Recruiting calendar](https://www.bellavego.com/recruiting-calendar?utm_source=github&utm_medium=list&utm_campaign=summer-2027-internships-finance-law&utm_content=summer-2027-internships-finance-law.calendar) for Google, Apple or Outlook, with the day each employer opened.
 - [Who is hiring in finance and law right now](https://www.bellavego.com/answers?utm_source=github&utm_medium=list&utm_campaign=summer-2027-internships-finance-law&utm_content=summer-2027-internships-finance-law.answers).
 
 Membership adds the newest roles, 3 days before they are free here, and up to two emails a day with roles that fit you. [See today's roles](https://www.bellavego.com/internships/2027-summer?utm_source=github&utm_medium=list&utm_campaign=summer-2027-internships-finance-law&utm_content=summer-2027-internships-finance-law.trial). Free with a Google account, no card.
